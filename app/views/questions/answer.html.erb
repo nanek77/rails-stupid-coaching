@@ -1,0 +1,15 @@
+<div class="p-5">
+
+<h2>Stupid Coaching</h2>
+
+<div class="ps-1 border-start border-3">
+  <p><%= @question %></p>
+  <p class="fst-italic">-You</p>
+</div>
+
+<div class="ps-1 border-start border-3 bg-warning-subtle">
+  <p class="fw-bold"><%= @answer %></p>
+  <p class="fst-italic">-Your coach</p>
+</div>
+<%= link_to "Ask a new question", ask_path %>
+</div>
